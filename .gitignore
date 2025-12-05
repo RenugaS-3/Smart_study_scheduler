@@ -1,0 +1,21 @@
+# Ignore environment files
+smart-study/ai-engine/.env
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+.venv/
+__pycache__/
+
+# Misc
+.vscode/
+.DS_Store
+
+
+.env
+*.env
+
+

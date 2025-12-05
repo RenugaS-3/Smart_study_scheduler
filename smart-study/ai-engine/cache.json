@@ -1,0 +1,83 @@
+{
+  "machine learning": {
+    "topic": "machine learning",
+    "definition": "Error generating content: Groq API error: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+    "types": [
+      "General"
+    ],
+    "study_time": "3 hours",
+    "session": "Afternoon",
+    "youtube_link": "https://www.youtube.com/results?search_query=machine+learning+tutorial",
+    "gfg_link": "https://www.geeksforgeeks.org/machine-learning/"
+  },
+  "computer networks": {
+    "topic": "computer networks",
+    "definition": "Error generating content: HTTPSConnectionPool(host='api.groq.com', port=443): Max retries exceeded with url: /openai/v1/chat/completions (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000024442146B40>, 'Connection to api.groq.com timed out. (connect timeout=60)'))",
+    "types": [
+      "General"
+    ],
+    "study_time": "3 hours",
+    "session": "Afternoon",
+    "youtube_link": "https://www.youtube.com/results?search_query=computer+networks+tutorial",
+    "gfg_link": "https://www.geeksforgeeks.org/computer-networks/"
+  },
+  "operating system": {
+    "topic": "operating system",
+    "definition": "Error generating content: Groq API error: {\"error\":{\"message\":\"Invalid API Key\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}}\n",
+    "types": [
+      "General"
+    ],
+    "study_time": "1.5 hours",
+    "session": "Evening",
+    "youtube_link": "https://www.youtube.com/results?search_query=operating+system+tutorial",
+    "gfg_link": "https://www.geeksforgeeks.org/operating-system/"
+  },
+  "hey give the proper time schedule for each topic and resources": {
+    "topic": "hey give the proper time schedule for each topic and resources",
+    "definition": "Study scheduling is the process of allocating specific time slots and resources to different computer science topics to ensure comprehensive and efficient learning. A proper schedule balances theoretical understanding, practical implementation (coding), and dedicated review periods. This systematic approach maximizes retention and minimizes burnout by setting realistic daily or weekly goals.",
+    "types": [
+      "Time-Boxed Scheduling (Fixed duration for tasks)",
+      "Topic-Flow Scheduling (Sequential mastery based on prerequisites)",
+      "Project-Based Scheduling (Structuring learning around practical outcomes)"
+    ],
+    "key_points": [
+      "Setting SMART goals (Specific, Measurable, Achievable, Relevant, Time-bound)",
+      "Integrating Spaced Repetition and dedicated review periods (20% of study time)",
+      "Prioritizing foundational concepts before tackling advanced topics",
+      "Allocating separate time slots for theory, practice, and debugging"
+    ],
+    "difficulty": "Medium",
+    "study_time": "1.5 hours",
+    "weight": 2,
+    "session": "Afternoon",
+    "resources": {
+      "youtube": "https://www.youtube.com/watch?v=liA7A0g9m60",
+      "gfg": "https://www.geeksforgeeks.org/how-to-plan-and-prepare-for-competitive-coding/",
+      "cheatsheet": "https://www.calnewport.com/blog/2012/10/05/the-art-of-the-schedule-a-primer/"
+    }
+  },
+  "deep learning": {
+    "topic": "deep learning",
+    "definition": "Deep learning is a specialized subset of machine learning utilizing artificial neural networks characterized by multiple hidden layers, hence the term \"deep.\" These deep architectures enable the system to automatically learn intricate, hierarchical features directly from raw data, eliminating the need for manual feature engineering. It is the dominant technique for complex tasks like image recognition, natural language processing, and generating synthetic content.",
+    "types": [
+      "Convolutional Neural Networks (CNNs)",
+      "Recurrent Neural Networks (RNNs)",
+      "Generative Adversarial Networks (GANs)"
+    ],
+    "key_points": [
+      "Uses hierarchical feature extraction across many layers.",
+      "Training relies on Backpropagation and Stochastic Gradient Descent.",
+      "Requires extremely large volumes of labeled data (data hungry).",
+      "Performance is heavily reliant on specialized hardware (GPUs and TPUs)."
+    ],
+    "difficulty": "Hard",
+    "study_time": "3.5 hours",
+    "weight": 5,
+    "session": "Morning (High Focus)",
+    "resources": {
+      "youtube": "https://www.youtube.com/watch?v=kYAKv-7zO4w",
+      "gfg": "https://www.geeksforgeeks.org/deep-learning-tutorial/",
+      "cheatsheet": "https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-deep-learning"
+    }
+  }
+}
